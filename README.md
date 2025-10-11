@@ -1,0 +1,1 @@
+This project consisted of using a method class, which i made into a CasinoSlot application using the Spins and the bets has the two integers. This was an Assignment for The Academy of Learning Career College.
